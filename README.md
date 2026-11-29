@@ -1,6 +1,6 @@
 <!-- ═══════════════════════  🕷️  HEADER  🕷️  ═══════════════════════ -->
 <p align="center">
-  <img src="./assets/spidey-banner.svg" width="100%" alt="UMESH — Your Friendly Neighborhood Software Engineer" />
+  <img src="./assets/spidey-banner.svg" width="100%" alt="UMESH — AI-Native Full-Stack Engineer" />
 </p>
 
 <p align="center">
